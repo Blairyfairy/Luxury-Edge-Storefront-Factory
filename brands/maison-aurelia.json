@@ -1,0 +1,21 @@
+{
+  "name": "Maison Aurelia",
+  "slug": "maison-aurelia",
+  "domain": "example.com",
+  "locale": "en-US",
+  "currency": "USD",
+  "positioning": "Modern heirlooms shaped by material, proportion, and quiet distinction.",
+  "audience": "Design-conscious collectors seeking enduring objects.",
+  "checkoutUrl": "https://example.com/checkout",
+  "theme": {
+    "background": "#f5f1e8",
+    "surface": "#fffdf8",
+    "text": "#211e1a",
+    "muted": "#746d63",
+    "accent": "#92724d"
+  },
+  "seo": {
+    "title": "Maison Aurelia | Considered Luxury Objects",
+    "description": "Discover considered accessories, leather goods, and objects selected for enduring design and thoughtful craft."
+  }
+}

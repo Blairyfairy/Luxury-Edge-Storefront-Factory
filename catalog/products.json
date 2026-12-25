@@ -1,0 +1,48 @@
+[
+  {
+    "id": "silk-scarf-001",
+    "slug": "celestial-silk-scarf",
+    "name": "Celestial Silk Scarf",
+    "category": "Accessories",
+    "price": 185,
+    "currency": "USD",
+    "description": "A hand-finished silk scarf with a restrained celestial motif and rolled edges.",
+    "image": "assets/product-scarf.svg",
+    "materials": [
+      "100% silk"
+    ],
+    "sku": "AUR-SCF-001",
+    "availability": "https://schema.org/InStock"
+  },
+  {
+    "id": "leather-case-001",
+    "slug": "structured-leather-case",
+    "name": "Structured Leather Case",
+    "category": "Leather Goods",
+    "price": 420,
+    "currency": "USD",
+    "description": "A compact structured case crafted for everyday essentials with understated hardware.",
+    "image": "assets/product-case.svg",
+    "materials": [
+      "Full-grain leather"
+    ],
+    "sku": "AUR-LTH-001",
+    "availability": "https://schema.org/InStock"
+  },
+  {
+    "id": "candle-001",
+    "slug": "amber-cedar-candle",
+    "name": "Amber Cedar Candle",
+    "category": "Home",
+    "price": 96,
+    "currency": "USD",
+    "description": "A balanced amber and cedar composition poured into a reusable architectural vessel.",
+    "image": "assets/product-candle.svg",
+    "materials": [
+      "Vegetable wax",
+      "Cotton wick"
+    ],
+    "sku": "AUR-HOM-001",
+    "availability": "https://schema.org/InStock"
+  }
+]
